@@ -1,0 +1,21 @@
+# Cache Python & IDE
+__pycache__/
+*.py[cod]
+.vscode/
+
+# Dataset & Video gốc (nặng)
+data/
+
+# Các kết quả output tạm & checkpoint thừa
+outputs/live/
+outputs/heatmap/
+outputs/court/eval/
+outputs/court/videos/
+outputs/court/train_history.json
+outputs/court/checkpoints/court_resnet34_unet_last.pt
+outputs/player/tracks/
+outputs/player/videos/
+
+# Cho phép giữ lại 2 model chính (nếu bị ignore ở trên)
+!outputs/court/checkpoints/court_resnet34_unet_best.pt
+!outputs/player/checkpoints/player_ssdlite_best.pt
